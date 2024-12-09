@@ -26,7 +26,7 @@ The `SessionManager` class includes several methods for handling session-related
 
 Sets a value in the session under the specified key.
 
-Parameters:
+##### Parameters:
 
 - `string $key`: The key to store the value.
 - `mixed $value`: The value to store.
@@ -39,9 +39,9 @@ $session->set('user_id', 123);
 
 #### `get(string $key, mixed $default = null): mixed`
 
-Retrieves a value from the session. If the key does not exist, it returns the provided default value.
+Retrieves a value from the session. If the key does not exist, it ##### returns the provided default value.
 
-Parameters:
+##### Parameters:
 
 - `string $key`: The key to retrieve.
 - `mixed $default`: The value to return if the key does not exist (default: null).
@@ -56,7 +56,7 @@ $userId = $session->get('user_id', 0);
 
 Removes a specific key-value pair from the session.
 
-Parameters:
+##### Parameters:
 
 - `string $key`: The key to remove.
 
@@ -70,11 +70,11 @@ $session->remove('user_id');
 
 Checks whether a specific key is defined in the session.
 
-Parameters:
+##### Parameters:
 
 - `string $key`: The key to check.
 
-Returns:
+##### Returns:
 
 - `bool`: `true` if the key exists, `false` otherwise.
 
@@ -110,7 +110,7 @@ $session->destroy();
 
 Retrieves the current session ID.
 
-Returns:
+##### Returns:
 
 - `string`: The current session ID.
 
@@ -124,7 +124,7 @@ $sessionId = $session->getId();
 
 Regenerates the session ID, optionally deleting the old session.
 
-Parameters:
+##### Parameters:
 
 - `bool $deleteOldSession`: Whether to delete the old session data (default: true).
 
