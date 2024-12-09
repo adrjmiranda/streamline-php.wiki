@@ -1,5 +1,3 @@
-# Route System
-
 ## Overview
 
 The Route System in the Streamline framework provides a powerful and flexible way to define, organize, and manage routes for your web application. It supports basic routing, route groups with middleware, and error handling. This page explains its core functionalities and demonstrates how to use the Router class effectively.
