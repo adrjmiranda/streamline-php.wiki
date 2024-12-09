@@ -96,7 +96,7 @@ Properties
 
 ## Methods
 
-- `\_\_construct(string $viewsPath)`
+- `__construct(string $viewsPath)`
   Initializes the class with the base path for views and configures the logger.
 
 - `addFunctions(array $functions)`
