@@ -62,6 +62,22 @@ $router->post('/submit', [FormController::class , 'submit']);
 $router->put('/update', [UpdateController::class , 'updateData']);
 ```
 
+## Defining list of enabled HTTP methods
+
+To define which HTTP methods will be enabled by default in your route system, you must use the `setCustomHttpMethods` function before adding any route. Example:
+
+```php
+$router = new Router();
+
+// Defines list of enabled HTTP methods
+$router->setCustomHttpMethods(['GET', 'POST', 'DELETE', 'PUT']);
+
+$router->get('/about', [HomeController::class , 'about']);
+$router->post('/submit', [FormController::class , 'submit']);
+
+$router->run();
+```
+
 ## Dynamic Parameters
 
 Dynamic parameters in routes can be defined using square brackets []. For example:
