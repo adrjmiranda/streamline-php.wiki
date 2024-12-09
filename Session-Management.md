@@ -22,7 +22,7 @@ Once instantiated, you can leverage the provided methods to interact with sessio
 
 The `SessionManager` class includes several methods for handling session-related operations.
 
-`set(string $key, mixed $value): void`
+#### `set(string $key, mixed $value): void`
 
 Sets a value in the session under the specified key.
 
@@ -37,7 +37,7 @@ Example:
 $session->set('user_id', 123);
 ```
 
-`get(string $key, mixed $default = null): mixed`
+#### `get(string $key, mixed $default = null): mixed`
 
 Retrieves a value from the session. If the key does not exist, it returns the provided default value.
 
@@ -52,7 +52,7 @@ Example:
 $userId = $session->get('user_id', 0);
 ```
 
-`remove(string $key): void`
+#### `remove(string $key): void`
 
 Removes a specific key-value pair from the session.
 
@@ -66,7 +66,7 @@ Example:
 $session->remove('user_id');
 ```
 
-`has(string $key): bool`
+#### `has(string $key): bool`
 
 Checks whether a specific key is defined in the session.
 
@@ -86,7 +86,7 @@ if ($session->has('user_id')) {
 }
 ```
 
-`clear(): void`
+#### `clear(): void`
 
 Removes all items from the session.
 
@@ -96,7 +96,7 @@ Example:
 $session->clear();
 ```
 
-`destroy(): void`
+#### `destroy(): void`
 
 Destroys the current session and clears all session data.
 
@@ -106,7 +106,7 @@ Example:
 $session->destroy();
 ```
 
-`getId(): string`
+#### `getId(): string`
 
 Retrieves the current session ID.
 
@@ -120,7 +120,7 @@ Example:
 $sessionId = $session->getId();
 ```
 
-`regenerateId(bool $deleteOldSession = true): void`
+#### `regenerateId(bool $deleteOldSession = true): void`
 
 Regenerates the session ID, optionally deleting the old session.
 
