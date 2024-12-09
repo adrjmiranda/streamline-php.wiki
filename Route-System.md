@@ -100,7 +100,7 @@ class HomeController {
 }
 ```
 
-The controller must have its public methods receiving an instance of [Streamline\Routing\Request](), an instance of [Streamline\Routing\Response]() and a list of arguments and returning an instance of Response
+The controller must have its public methods receiving an instance of `Request`, an instance of `Response` and a list of arguments and returning an instance of Response
 
 ## Middleware
 
@@ -140,7 +140,7 @@ class HomeMiddleware
 }
 ```
 
-The middleware must receive an instance of [Streamline\Routing\Request]() and a function, returning the function passing the [Streamline\Routing\Request]() instance as an argument.
+The middleware must receive an instance of `Request` and a function, returning the function passing the `Request` instance as an argument.
 
 ## Alias of a Route (Route Name)
 
