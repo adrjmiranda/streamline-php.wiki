@@ -170,10 +170,10 @@ $router->get('/', HomeController::class . ':index')
 
 ## Best Practices
 
-- Set an Appropriate TTL: Use a TTL that balances data freshness and cache efficiency.
-- Use Unique Keys: Ensure cache keys are unique for each entry to prevent collisions.
-- Clear Unused Cache: Periodically clear unused cache entries to free up disk space.
-- Combine with Middleware: Leverage caching middleware to automate response caching and improve performance.
+- **Set an Appropriate** TTL: Use a TTL that balances data freshness and cache efficiency.
+- **Use Unique Keys**: Ensure cache keys are unique for each entry to prevent collisions.
+- **Clear Unused Cache**: Periodically clear unused cache entries to free up disk space.
+- **Combine with Middleware**: Leverage caching middleware to automate response caching and improve performance.
 
 ## Conclusion
 
