@@ -1,5 +1,3 @@
-# Template System
-
 ## Overview
 
 Stremaline's template system offers a powerful template redesign tool with variable substitution, custom function injection, session definition, inclusion of separate template parts and environment customization.
